@@ -1,4 +1,4 @@
-# Fuzzy Matching Credit Card Demo
+# Fuzzy Matching Demo
 
 Companion code for the Medium article. This repo contains two SQL scripts that build and run a 4-stage fuzzy matching pipeline in Snowflake, using 1,000 synthetic payment records as the test dataset.
 
